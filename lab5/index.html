@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №5 - Освітлення та затінення</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Лабораторна робота №5: освітлення за моделлю Фонга у WebGL</h1>
+
+  <div class="panel">
+    <label>Форма:
+      <select id="shapeMenu">
+        <option value="sphere">Сфера</option>
+        <option value="cube">Куб</option>
+        <option value="torus">Тор</option>
+      </select>
+    </label>
+    <label>Затінення:
+      <select id="shadingMenu">
+        <option value="phong">Фонга (по фрагментах)</option>
+        <option value="gouraud">Гуро (по вершинах)</option>
+      </select>
+    </label>
+    <label>Об'єкт: <input type="color" id="objColor" value="#d9381e"></label>
+    <label>Світло: <input type="color" id="lightColor" value="#ffffff"></label>
+    <label>Фон: <input type="color" id="bgColor" value="#1c2433"></label>
+  </div>
+
+  <div class="panel sliders">
+    <label>Фонове (ambient)
+      <input type="range" id="ambient" min="0" max="1" step="0.01" value="0.2">
+      <output id="outAmbient">0.20</output>
+    </label>
+    <label>Дифузне (diffuse)
+      <input type="range" id="diffuse" min="0" max="1" step="0.01" value="0.8">
+      <output id="outDiffuse">0.80</output>
+    </label>
+    <label>Дзеркальне (specular)
+      <input type="range" id="specular" min="0" max="1" step="0.01" value="0.7">
+      <output id="outSpecular">0.70</output>
+    </label>
+    <label>Блиск (shininess)
+      <input type="range" id="shininess" min="1" max="128" step="1" value="32">
+      <output id="outShininess">32</output>
+    </label>
+    <label>Світло X
+      <input type="range" id="lightX" min="-5" max="5" step="0.1" value="2">
+      <output id="outLightX">2.0</output>
+    </label>
+    <label>Світло Y
+      <input type="range" id="lightY" min="-5" max="5" step="0.1" value="1.2">
+      <output id="outLightY">1.2</output>
+    </label>
+    <label>Світло Z
+      <input type="range" id="lightZ" min="-5" max="5" step="0.1" value="1.5">
+      <output id="outLightZ">1.5</output>
+    </label>
+  </div>
+
+  <div class="panel">
+    <label><input type="checkbox" id="chkRotate"> Обертання об'єкта</label>
+    <label><input type="checkbox" id="chkOrbit"> Рух світла по колу</label>
+    <button id="btnReset" type="button">Скинути</button>
+  </div>
+
+  <canvas id="glcanvas" width="800" height="500">
+    Ваш браузер не підтримує елемент canvas.
+  </canvas>
+
+  <p id="status" class="status"></p>
+
+  <script src="main.js"></script>
+</body>
+</html>
