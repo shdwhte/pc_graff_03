@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №4 - Перспектива та трансформація камери</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Лабораторна робота №4: ящик з кришкою (перспектива та камера)</h1>
+
+  <p class="hint">
+    Керування: клавіші <kbd>←</kbd> <kbd>→</kbd> повертають ящик разом з
+    кришкою навколо осі Y, клавіші <kbd>↑</kbd> <kbd>↓</kbd> відкривають та
+    закривають лише кришку.
+  </p>
+
+  <div class="panel">
+    <button id="btnLeft" type="button">← Повернути</button>
+    <button id="btnRight" type="button">Повернути →</button>
+    <button id="btnUp" type="button">↑ Відкрити</button>
+    <button id="btnDown" type="button">↓ Закрити</button>
+  </div>
+
+  <canvas id="glcanvas" width="800" height="500">
+    Ваш браузер не підтримує елемент canvas.
+  </canvas>
+
+  <p id="status" class="status"></p>
+
+  <script src="main.js"></script>
+</body>
+</html>
