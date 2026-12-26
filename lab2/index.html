@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №2 - Робота з пристроями введення</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Лабораторна робота №2: малювання мишею у WebGL</h1>
+
+  <div class="panel">
+    <div class="group">
+      <span class="label">Режим:</span>
+      <button id="btnPoint" class="mode active" type="button">Точки</button>
+      <button id="btnTriangle" class="mode" type="button">Трикутник</button>
+      <button id="btnCircle" class="mode" type="button">Коло</button>
+    </div>
+
+    <div class="group">
+      <label class="label" for="colorMenu">Колір фігур:</label>
+      <select id="colorMenu">
+        <option value="0,0,0">Чорний</option>
+        <option value="0.85,0.1,0.1">Червоний</option>
+        <option value="0.1,0.6,0.15">Зелений</option>
+        <option value="0.1,0.3,0.9">Синій</option>
+        <option value="0.95,0.6,0.0">Помаранчевий</option>
+        <option value="0.55,0.2,0.75">Фіолетовий</option>
+      </select>
+    </div>
+
+    <div class="group">
+      <label class="label" for="bgMenu">Колір фону після очищення:</label>
+      <select id="bgMenu">
+        <option value="1,1,1">Білий</option>
+        <option value="0.9,0.9,0.9">Світло-сірий</option>
+        <option value="1,0.96,0.8">Кремовий</option>
+        <option value="0.8,0.92,1">Світло-блакитний</option>
+        <option value="0.2,0.2,0.25">Темно-сірий</option>
+      </select>
+      <button id="btnClear" type="button">Очистити</button>
+    </div>
+  </div>
+
+  <canvas id="glcanvas" width="800" height="500">
+    Ваш браузер не підтримує елемент canvas.
+  </canvas>
+
+  <p id="status" class="status"></p>
+
+  <script src="main.js"></script>
+</body>
+</html>
